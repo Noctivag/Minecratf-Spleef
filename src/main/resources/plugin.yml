@@ -1,0 +1,60 @@
+name: NextLevelSpleef
+version: ${version}
+main: com.nextlevel.spleef.SpleefPlugin
+description: ${description}
+api-version: '1.21'
+author: NextLevel
+website: https://github.com/Noctivag/Minecratf-Spleef
+
+commands:
+  spleef:
+    description: Main Spleef command
+    usage: /<command> [subcommand]
+    aliases: [sp, spl]
+  spleefadmin:
+    description: Admin commands for Spleef
+    usage: /<command> [subcommand]
+    permission: spleef.admin
+    aliases: [spa, spadmin]
+
+permissions:
+  spleef.play:
+    description: Allows playing Spleef
+    default: true
+  spleef.join:
+    description: Allows joining Spleef games
+    default: true
+  spleef.leave:
+    description: Allows leaving Spleef games
+    default: true
+  spleef.admin:
+    description: Admin permissions for Spleef
+    default: op
+    children:
+      spleef.admin.create: true
+      spleef.admin.delete: true
+      spleef.admin.edit: true
+      spleef.admin.reload: true
+      spleef.admin.start: true
+      spleef.admin.stop: true
+  spleef.admin.create:
+    description: Create new arenas
+    default: op
+  spleef.admin.delete:
+    description: Delete arenas
+    default: op
+  spleef.admin.edit:
+    description: Edit arenas
+    default: op
+  spleef.admin.reload:
+    description: Reload plugin configuration
+    default: op
+  spleef.admin.start:
+    description: Force start games
+    default: op
+  spleef.admin.stop:
+    description: Force stop games
+    default: op
+  spleef.vip:
+    description: VIP features access
+    default: false

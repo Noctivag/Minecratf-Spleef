@@ -1,0 +1,53 @@
+# Next Level Spleef Plugin Configuration
+
+# Game Settings
+game:
+  min-players: 2
+  max-players: 8
+  countdown-time: 10
+  max-game-time: 300
+  respawn-delay: 3
+  enable-powerups: true
+  powerup-spawn-chance: 0.15
+  enable-stats: true
+  broadcast-winner: true
+
+# Arena Settings
+arena:
+  default-floor-material: SNOW_BLOCK
+  regenerate-on-end: true
+  fall-damage: false
+  pvp-enabled: false
+  block-place: false
+  item-drop: false
+  item-pickup: false
+
+# PowerUp Settings
+powerups:
+  double-jump:
+    enabled: true
+    duration: 10
+  speed:
+    enabled: true
+    duration: 8
+    amplifier: 2
+  multi-break:
+    enabled: true
+    duration: 5
+    radius: 1
+  freeze:
+    enabled: true
+    duration: 3
+
+# Messages
+messages:
+  prefix: '&8[&6Spleef&8] &7'
+  game-starting: 'Game starting in {time} seconds!'
+  game-started: 'Game has started! Break blocks under your opponents!'
+  player-eliminated: '&c{player} has been eliminated!'
+  player-won: '&a{player} has won the game!'
+  not-enough-players: '&cNot enough players to start!'
+  already-in-game: '&cYou are already in a game!'
+  game-full: '&cThis game is full!'
+  joined-game: '&aYou joined the game!'
+  left-game: '&eYou left the game!'
