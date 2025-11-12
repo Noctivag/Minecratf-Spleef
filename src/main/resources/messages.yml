@@ -1,0 +1,29 @@
+# Custom Messages Configuration
+
+prefix: '&8[&6Spleef&8] &7'
+
+# Game Messages
+game-starting: '&eGame starting in &a{time} &eseconds!'
+game-started: '&aGame has started! &7Break blocks under your opponents!'
+player-eliminated: '&c{player} &7has been eliminated!'
+player-won: '&6&l{player} &ahas won the game!'
+not-enough-players: '&cNot enough players to start the game!'
+already-in-game: '&cYou are already in a game!'
+game-full: '&cThis game is full!'
+joined-game: '&aYou joined the game!'
+left-game: '&eYou left the game!'
+
+# Arena Messages
+arena-created: '&aArena &e{arena} &acreated successfully!'
+arena-deleted: '&cArena &e{arena} &cdeleted!'
+arena-not-found: '&cArena not found!'
+arena-already-exists: '&cAn arena with that name already exists!'
+
+# Admin Messages
+reload-success: '&aConfiguration reloaded successfully!'
+no-permission: '&cYou do not have permission to do that!'
+
+# PowerUp Messages
+powerup-received: '&aYou received: &e{powerup}!'
+powerup-activated: '&e{powerup} &aactivated!'
+powerup-expired: '&e{powerup} &cexpired!'
